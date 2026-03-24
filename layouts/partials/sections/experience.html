@@ -62,7 +62,7 @@
                                                 
                                                 {{ if eq $jobIdx 0 }}
                                                     <small>-</small>
-                                                    <a href="{{ $companyUrl }}" target="_blank">{{ $company }}</a>
+                                                    <a href="{{ $companyUrl }}" target="_blank" rel="noopener noreferrer">{{ $company }}</a>
                                                 {{ end }}
                                             </div>
                                             <div class="d-block">
@@ -74,9 +74,10 @@
                                                                 <a
                                                                     href="{{ .url }}"
                                                                     target="_blank"
+                                                                    rel="noopener noreferrer"
                                                                     {{ if .tooltip}}
-                                                                        data-bs-toggle="tooltip" 
-                                                                        data-bs-placement="top" 
+                                                                        data-bs-toggle="tooltip"
+                                                                        data-bs-placement="top"
                                                                         data-bs-original-title={{.tooltip}}
                                                                     {{ end }}
                                                                 >
@@ -87,10 +88,10 @@
                                                         {{ range $job.featuredItems.customIcons }}
                                                             <div class="list-inline-item">
                                                                 <a
-                                                                    class="d-flex align-items-center justify-content-between" 
-                                                                    href="{{ .url }}" 
+                                                                    class="d-flex align-items-center justify-content-between"
+                                                                    href="{{ .url }}"
                                                                     target="_blank"
-
+                                                                    rel="noopener noreferrer"
                                                                     {{ if .tooltip}}
                                                                         data-bs-toggle="tooltip" 
                                                                         data-bs-placement="top" 

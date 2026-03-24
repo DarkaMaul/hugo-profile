@@ -32,6 +32,7 @@
                                     mailto:{{ .Site.Params.contact.email }}
                                   {{ end }}'
                             target="_blank"
+                            rel="noopener noreferrer"
                             class="btn"
                         >
                             {{ $contact.btnName | default .Site.Params.contact.btnName | default (i18n "contact") }}
